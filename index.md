@@ -1,9 +1,9 @@
 # Gamez Hub privacy policy
 
-Last updated: 2026-12-12
+Last updated: 2026-12-13
 
 Gamez Hub is a Windows app that lists and starts the games installed on your PC by game stores (Steam, Epic Games,
-GOG, EA app, Ubisoft Connect and Battle.net), and, if you choose a folder, the game shortcuts in it.
+GOG, EA app, Ubisoft Connect, Battle.net and HoYoPlay), and, if you choose a folder, the game shortcuts in it.
 
 ## What Gamez Hub collects and sends
 
@@ -17,7 +17,7 @@ To show your games, Gamez Hub reads, on your PC only:
 
 - the install records that the game stores above keep on your PC (their own files and Windows registry entries, for
   example Steam's library and app manifest files, the Epic Games Launcher's install manifests, and GOG's, Ubisoft
-  Connect's, EA app's and Battle.net's install entries), to find the games they installed. You can turn each store
+  Connect's, EA app's, Battle.net's and HoYoPlay's install entries), to find the games they installed. You can turn each store
   off in Settings;
 - the shortcuts in the games folder, if you choose one;
 - the local files and Windows registry entries of game clients you have installed (for example the folders, install
