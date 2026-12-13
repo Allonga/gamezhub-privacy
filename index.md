@@ -23,6 +23,9 @@ To show your games, Gamez Hub reads, on your PC only:
 - the local files and Windows registry entries of game clients you have installed (for example the folders, install
   records and cover pictures that Steam or the Epic Games Launcher keep on your PC), to show game details, covers,
   install sizes and updates;
+- the store-page text that Steam saves on this PC for the games of the Steam accounts used on it (after a game's page
+  is opened in Steam) and the Epic Games Launcher's local catalog, to show a game's description, developer and publisher on its details page.
+  Nothing is downloaded and nothing is sent anywhere;
 - Windows' list of installed programs (the Uninstall entries in the registry), only to read the entries of the game
   stores above and their games (names and install folders) and to find a game's own uninstaller when you choose to
   uninstall a game. Other programs are not listed;
