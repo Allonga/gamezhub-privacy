@@ -1,6 +1,6 @@
 # Gamez Hub privacy policy
 
-Last updated: 2026-12-13
+Last updated: 2026-12-21
 
 Gamez Hub is a Windows app that lists and starts the games installed on your PC by game stores (Steam, Epic Games,
 GOG, EA app, Ubisoft Connect, Battle.net and HoYoPlay), and, if you choose a folder, the game shortcuts in it.
@@ -24,7 +24,9 @@ To show your games, Gamez Hub reads, on your PC only:
   records and cover pictures that Steam or the Epic Games Launcher keep on your PC), to show game details, covers,
   install sizes and updates;
 - the store-page text that Steam saves on this PC for the games of the Steam accounts used on it (after a game's page
-  is opened in Steam) and the Epic Games Launcher's local catalog, to show a game's description, developer and publisher on its details page.
+  is opened in Steam) and the Epic Games Launcher's local catalog, to show a game's description, developer and publisher in its
+  details pane;
+- the store data that Steam keeps on this PC about its games, to show a Steam game's genre, release date and features.
   Nothing is downloaded and nothing is sent anywhere;
 - Windows' list of installed programs (the Uninstall entries in the registry), only to read the entries of the game
   stores above and their games (names and install folders) and to find a game's own uninstaller when you choose to
@@ -39,7 +41,9 @@ None of this leaves your PC.
   X button does (close to tray or quit), and whether the "still running in the tray" notice was shown.
 - The app's local storage, kept per shortcut name or store game: your favourites, hidden games, notes and play
   history (start and end times), plus your hotkey choice, display choices and any custom cover pictures you pick.
-  The app's built-in browser engine also keeps its own cache files in the same data folder.
+  It also keeps the descriptions, developer and publisher names read from Steam and the Epic Games Launcher, so they
+  can still be shown after a store's app is removed. The app's built-in browser engine also keeps its own cache files in
+  the same data folder.
 
 You can add, change or remove the games folder and change the settings in the app at any time. When you uninstall
 the Microsoft Store version of Gamez Hub, Windows removes the data it kept for the app. If a "Gamez Hub" folder
